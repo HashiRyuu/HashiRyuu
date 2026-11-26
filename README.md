@@ -10,7 +10,7 @@ My portfolio brings together technical implementations, experimental prototypes,
 
 | Project | Technical focus |
 | --- | --- |
-| [MIPS CPU](https://github.com/HashiRyuu/MIPS-CPU) | 32-bit CPU datapath, ALU, registers, memory, instruction decoding, and MIPS assembly routines |
+| [MIPS CPU](https://github.com/HashiRyuu/MIPS-CPU) | Logisim-evolution circuit model of a 32-bit CPU datapath, ALU, registers, memory, instruction decoding, and MIPS assembly routines |
 | [Arduino Embedded Systems](https://github.com/HashiRyuu/Arduino-Embedded-Systems) | Microcontroller programming, PWM, hardware interrupts, fan RPM measurement, and sensor/LCD interfacing |
 
 ## Software and application development
@@ -24,7 +24,6 @@ My portfolio brings together technical implementations, experimental prototypes,
 | [Outdoor Adventures](https://github.com/HashiRyuu/Outdoor-Adventures-CPP) | Collaborative C++ reservation application using custom data structures, object-oriented design, and file I/O |
 | [RPG Project](https://github.com/HashiRyuu/RPG_Project) | Collaborative SFML game and web prototype with separate backend and HTTP-client components |
 | [Local AI Chat](https://github.com/HashiRyuu/spookathon) | Hackathon prototype integrating a browser interface, Node.js proxy, and Ollama |
-| [StudentLife](https://github.com/HashiRyuu/spookathon1) | Collaborative productivity prototype with AI chat, task planning, notes, and utility tools |
 
 ## Programming and algorithm implementations
 
@@ -36,16 +35,22 @@ My portfolio brings together technical implementations, experimental prototypes,
 | [Python Fundamentals](https://github.com/HashiRyuu/Python-Fundamentals) | Data processing, collections, object-oriented programming, and Tkinter desktop applications |
 | [Java Fundamentals](https://github.com/HashiRyuu/Java-Fundamentals) | Control flow, arrays, collections, file processing, class design, and ordering applications |
 
-## Technical toolkit
+## Technologies demonstrated in public repositories
 
 | Area | Languages and tools |
 | --- | --- |
-| Programming | C, C++, Python, Java, MIPS assembly |
-| Digital design | Verilog, Logisim-evolution, Vivado, combinational and sequential logic |
+| Programming | C++, Python, Java, MIPS assembly |
+| Digital design | Logisim-evolution, combinational and sequential logic |
 | Embedded systems | Arduino, GPIO, PWM, interrupts, sensor interfacing |
-| Circuit engineering | Circuit analysis, simulation, oscilloscopes, multimeters |
 | Application development | SFML, Tkinter, HTML, CSS, JavaScript |
 | Development workflow | Git, GitHub, CMake, GCC, JDK |
+
+## Developing skills
+
+- C programming, Verilog RTL design, and FPGA development using Vivado
+- Circuit analysis, simulation, and bench measurement using oscilloscopes and multimeters
+
+These are areas of ongoing development; the public repositories do not yet demonstrate all of these skills.
 
 ## Engineering interests
 
