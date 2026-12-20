@@ -10,7 +10,7 @@ I'm an Electrical & Computer Engineering student at UC San Diego interested in d
 | [Arduino Embedded Systems](https://github.com/HashiRyuu/Arduino-Embedded-Systems) | See how a tachometer interrupt turns fan pulses into an RPM reading. Two other sketches control an RGB LED and display sensor readings on an LCD. |
 | [Hashi Language Interpreter](https://github.com/HashiRyuu/lanProject) | Build a small C++ interpreter and run the included program. Follow a command from a line of text through variable lookup to a result or a line-numbered error. |
 
-I program in C. I'm currently developing my skills in Verilog, FPGA design with Vivado, circuit analysis, and bench measurements.
+I'm currently developing my skills in Verilog, FPGA design with Vivado, circuit analysis, and bench measurements.
 
 ## More software projects
 
