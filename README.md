@@ -1,4 +1,4 @@
-# Hi, I'm Hashi
+# Hi, I'm Jayden
 
 I'm an Electrical & Computer Engineering student at UC San Diego interested in digital hardware and embedded systems. I like tracing what happens between a line of code and the hardware that executes it.
 
